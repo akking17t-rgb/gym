@@ -1,0 +1,6 @@
+{
+  "name": "FiTusion",
+  "description": "Sculpt Your Body, Elevate Your Spirit - A high-performance digital fitness and conditioning platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
